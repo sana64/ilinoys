@@ -24,57 +24,59 @@
             padding: 0 20px;
         }
 
-        /* Заголовок */
         .hero-header {
             background: linear-gradient(135deg, #0a2f1a 0%, #1a4a2a 100%);
             color: white;
             text-align: center;
-            padding: 48px 20px 56px;
+            padding: 32px 20px;
         }
 
         .hero-header h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            line-height: 1.2;
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            white-space: nowrap;
         }
 
         .hero-header h1 span:first-child {
-            display: block;
-            font-size: 2.8rem;
-            font-weight: 600;
-            margin-bottom: 8px;
+            display: inline;
         }
 
         .hero-header h1 span:last-child {
-            display: block;
-            font-size: 3.8rem;
+            display: inline;
             color: #FFD966;
-            margin-top: 5px;
         }
 
-        .hero-header p {
-            font-size: 1.3rem;
-            margin-top: 20px;
-            opacity: 0.92;
+        .hero-image {
+            position: relative;
+            width: 100%;
         }
 
-        /* главное фото */
         .hero-image img {
             width: 100%;
             height: auto;
             display: block;
-            max-height: 75vh;
+            max-height: 70vh;
             object-fit: cover;
         }
 
-        /* план + описание — упрощённый вариант */
+        .hero-caption {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.85);
+            color: black;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
         .two-cols {
             display: flex;
             flex-wrap: wrap;
             gap: 32px;
-            margin: 0 0 50px;
-            position: relative;
-            top: -52px;
+            margin: 48px 0 50px;
         }
 
         .plan {
@@ -85,7 +87,7 @@
         .plan img {
             width: 100%;
             border-radius: 16px;
-            box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
             display: block;
         }
 
@@ -95,9 +97,9 @@
             background: white;
             padding: 24px 28px;
             border-radius: 16px;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
             font-size: 1.05rem;
             line-height: 1.45;
+            border: 1px solid #eaeaea;
         }
 
         .description p {
@@ -114,7 +116,6 @@
             font-size: 0.95rem;
         }
 
-        /* галереи */
         .gallery {
             margin: 55px 0;
         }
@@ -148,7 +149,6 @@
             box-shadow: 0 8px 20px rgba(0,0,0,0.15);
         }
 
-        /* модалка */
         .modal {
             display: none;
             position: fixed;
@@ -179,35 +179,34 @@
             cursor: pointer;
         }
 
-        @media (max-width: 800px) {
-            .hero-header h1 span:first-child { font-size: 1.8rem; }
-            .hero-header h1 span:last-child { font-size: 2.2rem; }
-            .hero-header p { font-size: 1rem; }
-            .hero-header { padding: 30px 16px 40px; }
-            .two-cols { top: -30px; gap: 20px; }
+        @media (max-width: 900px) {
+            .hero-header h1 {
+                font-size: 1.5rem;
+                white-space: normal;
+            }
+            .hero-header { padding: 20px 16px; }
             .description { font-size: 0.95rem; padding: 18px; }
             .gallery h3 { font-size: 1.6rem; }
+            .two-cols { margin: 30px 0 40px; }
+            .hero-caption { font-size: 0.8rem; bottom: 12px; left: 12px; padding: 5px 14px; }
         }
     </style>
 </head>
 <body>
 
-<!-- Заголовок -->
 <div class="hero-header">
     <h1>
-        <span>Сделай ремонт</span>
+        <span>Сделай ремонт </span>
         <span>и живи 3 года без аренды</span>
     </h1>
-    <p>Дом сдан, рядом МЦД, а скоро и метро</p>
 </div>
 
-<!-- Фото -->
 <div class="hero-image">
     <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/main.jpg" alt="Новостройка">
+    <div class="hero-caption">Дом сдан, рядом МЦД, а скоро и метро</div>
 </div>
 
 <div class="container">
-    <!-- План + описание (упрощённая правая плашка) -->
     <div class="two-cols">
         <div class="plan">
             <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/plan.jpg" alt="План квартиры">
@@ -220,7 +219,6 @@
         </div>
     </div>
 
-    <!-- Двор -->
     <div class="gallery">
         <h3>Двор и территория</h3>
         <div class="grid">
@@ -230,37 +228,32 @@
         </div>
     </div>
 
-    <!-- Подъезд -->
     <div class="gallery">
         <h3>Современный подъезд</h3>
         <div class="grid">
             <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/p1.jpg" alt="подъезд">
             <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/p2.jpg" alt="подъезд">
             <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/p3.jpg" alt="подъезд">
-                    </div>
+        </div>
     </div>
 
-    <!-- Квартира (без дублей) -->
     <div class="gallery">
         <h3>Квартира</h3>
         <div class="grid" id="flatGrid"></div>
     </div>
 
-    <!-- Виды -->
     <div class="gallery">
         <h3>Виды</h3>
         <div class="grid" id="viewsGrid"></div>
     </div>
 </div>
 
-<!-- Модалка -->
 <div id="modal" class="modal">
     <span class="close">&times;</span>
     <img id="modalImg" src="" alt="увеличенное">
 </div>
 
 <script>
-    // Убрал дублирующийся k9.jpg — теперь каждое фото только один раз
     const flatList = [
         "k1","k2","k4","k5","k6","k8","k9","k10","k11"
     ].map(n => `https://raw.githubusercontent.com/sana64/ilinoys/main/${n}.jpg`);
@@ -288,7 +281,6 @@
         viewsGrid.appendChild(img);
     });
 
-    // модалка
     const modal = document.getElementById("modal");
     const modalImg = document.getElementById("modalImg");
     const closeModal = document.querySelector(".close");
