@@ -3,298 +3,314 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Продажа квартиры ЖК Ильинойс</title>
+    <title>Сделай ремонт — живи без аренды 3 года</title>
     <style>
-        body {
+        * {
             margin: 0;
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background: #f5f5f5;
-            color: #222;
-            line-height: 1.4;
-        }
-        .wrap {
-            max-width: 1000px;
-            margin: 0 auto;
-            background: white;
-            padding: 0 25px 20px 25px;
-            box-shadow: 0 0 15px rgba(0,0,0,0.1);
-        }
-
-        /* Шапка с крупным фото f8 как фон */
-        .hero {
-            background-image: url('https://raw.githubusercontent.com/sana64/ilinoys/main/f8.webp');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            border-radius: 0 0 30px 30px;
-            margin: 0 -25px 0 -25px; /* растягиваем на всю ширину wrap */
-            padding: 40px 30px 30px 30px;
-            color: white;
-            text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
-            box-shadow: inset 0 0 0 1000px rgba(0, 20, 30, 0.3); /* затемнение для читаемости */
-        }
-
-        .hero h1 {
-            font-size: 36px;
-            margin: 10 0 10px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            color: white;
-        }
-        .hero h1 span {
-            background: #d32f2f;
-            color: white;
-            padding: 8px 20px;
-            border-radius: 40px;
-            font-size: 24px;
-            text-shadow: none;
-        }
-        .hero p {
-            font-size: 22px;
-            margin: 5px 0;
-            font-weight: 500;
-        }
-
-        h2 {
-            font-size: 22px;
-            margin: 25px 0 15px;
-            border-bottom: 2px solid #ddd;
-            padding-bottom: 6px;
-        }
-        .info-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px 30px;
-            background: #f0f3f8;
-            padding: 18px;
-            border-radius: 14px;
-            margin: 15px 0;
-        }
-        .info-item {
-            font-size: 17px;
-        }
-        .info-item b {
-            margin-right: 6px;
-            color: #0a3b5b;
-        }
-        .metro {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            background: #e4eef7;
-            padding: 16px;
-            border-radius: 14px;
-        }
-        .metro p {
-            margin: 0;
-        }
-        .desc {
-            background: #faf5e9;
-            padding: 18px;
-            border-radius: 14px;
-            white-space: pre-line;
-            margin: 20px 0;
-        }
-        .gallery {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin: 20px 0;
-        }
-        .gallery img {
-            width: 130px;
-            height: 100px;
-            object-fit: cover;
-            border-radius: 12px;
-            border: 1px solid #ccc;
-            cursor: pointer;
-        }
-        .house-box {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px 40px;
-            background: #edf2f6;
-            padding: 18px;
-            border-radius: 14px;
-        }
-        .form-block {
-            background: #e8f0fe;
-            padding: 25px;
-            border-radius: 20px;
-            margin-top: 25px;
-        }
-        input, textarea {
-            width: 100%;
-            padding: 12px 18px;
-            margin: 8px 0 16px;
-            border: 1px solid #aaa;
-            border-radius: 40px;
-            font-size: 16px;
+            padding: 0;
             box-sizing: border-box;
         }
-        textarea {
-            border-radius: 20px;
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #fff;
+            color: #1a1a2a;
+            line-height: 1.4;
         }
-        button {
-            background: #d32f2f;
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Заголовок */
+        .hero-header {
+            background: linear-gradient(135deg, #0a2f1a 0%, #1a4a2a 100%);
             color: white;
-            border: none;
-            padding: 14px 30px;
-            font-size: 18px;
-            border-radius: 50px;
-            font-weight: bold;
+            text-align: center;
+            padding: 48px 20px 56px;
+        }
+
+        .hero-header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .hero-header h1 span:first-child {
+            display: block;
+            font-size: 2.8rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .hero-header h1 span:last-child {
+            display: block;
+            font-size: 3.8rem;
+            color: #FFD966;
+            margin-top: 5px;
+        }
+
+        .hero-header p {
+            font-size: 1.3rem;
+            margin-top: 20px;
+            opacity: 0.92;
+        }
+
+        /* главное фото */
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 75vh;
+            object-fit: cover;
+        }
+
+        /* план + описание — упрощённый вариант */
+        .two-cols {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            margin: 0 0 50px;
+            position: relative;
+            top: -52px;
+        }
+
+        .plan {
+            flex: 1.2;
+            min-width: 260px;
+        }
+
+        .plan img {
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+            display: block;
+        }
+
+        .description {
+            flex: 1.8;
+            min-width: 260px;
+            background: white;
+            padding: 24px 28px;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            font-size: 1.05rem;
+            line-height: 1.45;
+        }
+
+        .description p {
+            margin-bottom: 0.9rem;
+        }
+
+        .badge {
+            background: #eef3ee;
+            padding: 10px 18px;
+            border-radius: 30px;
+            display: inline-block;
+            font-weight: 500;
+            margin-top: 8px;
+            font-size: 0.95rem;
+        }
+
+        /* галереи */
+        .gallery {
+            margin: 55px 0;
+        }
+
+        .gallery h3 {
+            font-size: 2rem;
+            margin-bottom: 24px;
+            padding-left: 12px;
+            border-left: 5px solid #ff9f4a;
+            font-weight: 600;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .grid img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 20px;
             cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
-        button:hover {
-            background: #b71c1c;
+
+        .grid img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
         }
-        .footer {
-            margin: 30px 0 10px;
-            color: #555;
-            font-size: 15px;
-        }
-        a {
-            color: #d32f2f;
-        }
-        /* простое модальное окно */
+
+        /* модалка */
         .modal {
             display: none;
             position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.8);
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.92);
+            z-index: 1000;
             justify-content: center;
             align-items: center;
-            z-index: 999;
+            cursor: pointer;
         }
+
         .modal img {
             max-width: 90%;
             max-height: 90%;
-            border-radius: 10px;
+            border-radius: 12px;
         }
-        .modal.active {
-            display: flex;
+
+        .close {
+            position: absolute;
+            top: 25px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
         }
-        @media (max-width: 600px) {
-            .hero h1 { font-size: 28px; }
-            .hero h1 span { font-size: 20px; }
-            .gallery img { width: calc(33% - 8px); height: auto; }
+
+        @media (max-width: 800px) {
+            .hero-header h1 span:first-child { font-size: 1.8rem; }
+            .hero-header h1 span:last-child { font-size: 2.2rem; }
+            .hero-header p { font-size: 1rem; }
+            .hero-header { padding: 30px 16px 40px; }
+            .two-cols { top: -30px; gap: 20px; }
+            .description { font-size: 0.95rem; padding: 18px; }
+            .gallery h3 { font-size: 1.6rem; }
         }
     </style>
 </head>
 <body>
 
-<div class="wrap">
+<!-- Заголовок -->
+<div class="hero-header">
+    <h1>
+        <span>Сделай ремонт</span>
+        <span>и живи 3 года без аренды</span>
+    </h1>
+    <p>Дом сдан, рядом МЦД, а скоро и метро</p>
+</div>
 
-    <!-- Шапка с крупным фото f8 -->
-    <div class="hero">
-        <h1>
-            1‑к квартира, 37,3 м², 15/23 эт.
-            <span>−1,5 млн ₽</span>
-        </h1>
-        <p><strong>ул. Александровская, д. 3</strong> · ЖК «Ильинойс»</p>
+<!-- Фото -->
+<div class="hero-image">
+    <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/main.jpg" alt="Новостройка">
+</div>
+
+<div class="container">
+    <!-- План + описание (упрощённая правая плашка) -->
+    <div class="two-cols">
+        <div class="plan">
+            <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/plan.jpg" alt="План квартиры">
+        </div>
+        <div class="description">
+            <p><strong>Рядом:</strong> библиотека, стадион. Пешком 15 мин до МЦД Красногорская, 10 мин до Ивановских прудов, 15 до пляжа на Москве‑реке.</p>
+            <p>На маршрутке в Петрово Дальнее за 20 минут. Автобусы в Сберсити (2 км) уже ездят, скоро их станет больше. Через пару лет откроют метро — до делового центра за полчаса.</p>
+            <p><strong>Рядом третий корпус на котловане</strong>, через год можно будет там квартиры брать ремонтировать.</p>
+            <div class="badge">Акция: сделайте ремонт и живите без аренды 3 года</div>
+        </div>
     </div>
 
-    <!-- Коротко о квартире -->
-    <h2>📌 О квартире</h2>
-    <div class="info-grid">
-        <div class="info-item"><b>Комнат:</b> 1</div>
-        <div class="info-item"><b>Площадь:</b> 37,3 м²</div>
-        <div class="info-item"><b>Кухня:</b> 10 м²</div>
-        <div class="info-item"><b>Этаж:</b> 15/23</div>
-        <div class="info-item"><b>Лоджия:</b> есть</div>
-        <div class="info-item"><b>Ключи:</b> весной (дом сдан)</div>
+    <!-- Двор -->
+    <div class="gallery">
+        <h3>Двор и территория</h3>
+        <div class="grid">
+            <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/d1.jpg" alt="двор">
+            <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/d2.jpg" alt="двор">
+            <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/d3.jpg" alt="двор">
+        </div>
     </div>
 
-    <!-- Расположение -->
-    <h2>🚇 Расположение</h2>
-    <div class="metro">
-        <p><b>Красногорская</b> 11–15 мин</p>
-        <p><b>Павшино</b> 21–30 мин</p>
-        <p><b>Мякинино</b> от 31 мин</p>
-    </div>
-    <p style="margin-top: 12px;">
-        🚗 25 мин до Москва Сити, 15 мин до ТТК<br>
-        🚶 15 мин до МЦД, 10 мин до Ивановских прудов, 15 до пляжа<br>
-        🚌 маршрутка до Петрово Дальнее (20′), автобусы в Сберсити (скоро московские)
-    </p>
-
-    <!-- Подробное описание (как в тг) -->
-    <h2>📝 Описание</h2>
-    <div class="desc">
-        <b>дом сдан, ключи весной</b>, фотографии от ремонтников для примера. 
-        <span style="background: #ffd966; padding: 2px 8px;">если сами будете делать — цена на 1,5 млн меньше</span><br><br>
-        Рядом библиотека, стадион, центр долголетия с бассейном (лучший в Подмосковье).<br>
-        Пешком 15 мин до МЦД, 10 мин до Ивановских прудов, 15 до пляжа на Москве‑реке.<br>
-        На маршрутке можно в Петрово Дальнее за 20 минут доехать.<br>
-        Автобусы в Сберсити (2 км) уже ездят, скоро их станет больше и появятся московские.
+    <!-- Подъезд -->
+    <div class="gallery">
+        <h3>Современный подъезд</h3>
+        <div class="grid">
+            <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/p1.jpg" alt="подъезд">
+            <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/p2.jpg" alt="подъезд">
+            <img src="https://raw.githubusercontent.com/sana64/ilinoys/main/p3.jpg" alt="подъезд">
+                    </div>
     </div>
 
-    <!-- Дом -->
-    <h2>🏢 О доме</h2>
-    <div class="house-box">
-        <div><b>ЖК:</b> Ильинойс, Дом 2 (корпус 1,2)</div>
-        <div><b>Сдан:</b> 4 кв. 2025</div>
-        <div><b>Тип:</b> монолитный, 23 этажа</div>
-        <div><b>Лифты:</b> пассажирский + грузовой</div>
-        <div><b>Двор:</b> детская площадка</div>
-        <div><b>Участие:</b> другое</div>
+    <!-- Квартира (без дублей) -->
+    <div class="gallery">
+        <h3>Квартира</h3>
+        <div class="grid" id="flatGrid"></div>
     </div>
 
-    <!-- Фото галерея (12 штук) -->
-    <h2>📷 Фото (пример)</h2>
-    <div class="gallery" id="gallery"></div>
-
-    <!-- Контакты: форма -->
-    <h2>✉️ Контакты</h2>
-    <div class="form-block">
-        <form id="simpleForm">
-            <input type="text" placeholder="Ваше имя" required>
-            <input type="email" placeholder="Ваш email" required>
-            <textarea rows="3" placeholder="Сообщение, вопрос..."></textarea>
-            <button type="submit">Отправить на почту</button>
-            <p style="margin: 12px 0 0;">📧 <b>sana64@bk.ru</b> (письмо придёт туда)</p>
-        </form>
-        <p style="font-size: 14px; color: #444;">* демо, письмо никуда не уходит, только напоминание</p>
-    </div>
-
-    <!-- Футер -->
-    <div class="footer">
-        ул. Александровская, д. 3 · 1‑к квартира 37,3 м² · 15/23 этаж
+    <!-- Виды -->
+    <div class="gallery">
+        <h3>Виды</h3>
+        <div class="grid" id="viewsGrid"></div>
     </div>
 </div>
 
-<!-- Модальное окно для фото -->
-<div class="modal" id="modal" onclick="this.classList.remove('active')">
-    <img id="modalImg" src="">
+<!-- Модалка -->
+<div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <img id="modalImg" src="" alt="увеличенное">
 </div>
 
 <script>
-    // создаём 12 фото f1...f12
-    const gallery = document.getElementById('gallery');
-    const baseUrl = 'https://raw.githubusercontent.com/sana64/ilinoys/main/f';
-    for (let i = 1; i <= 12; i++) {
-        const img = document.createElement('img');
-        img.src = baseUrl + i + '.webp';
-        img.alt = 'foto' + i;
-        img.onerror = function() { this.src = 'https://via.placeholder.com/130x100?text=фото'; };
-        img.onclick = function() {
-            const modal = document.getElementById('modal');
-            const modalImg = document.getElementById('modalImg');
-            modalImg.src = this.src;
-            modal.classList.add('active');
-        };
-        gallery.appendChild(img);
+    // Убрал дублирующийся k9.jpg — теперь каждое фото только один раз
+    const flatList = [
+        "k1","k2","k4","k5","k6","k8","k9","k10","k11"
+    ].map(n => `https://raw.githubusercontent.com/sana64/ilinoys/main/${n}.jpg`);
+
+    const viewsList = [
+        "https://raw.githubusercontent.com/sana64/ilinoys/main/d4.jpg",
+        "https://raw.githubusercontent.com/sana64/ilinoys/main/k12.jpg",
+        "https://raw.githubusercontent.com/sana64/ilinoys/main/v2.jpg"
+    ];
+
+    const flatGrid = document.getElementById("flatGrid");
+    const viewsGrid = document.getElementById("viewsGrid");
+
+    flatList.forEach(src => {
+        let img = document.createElement("img");
+        img.src = src;
+        img.loading = "lazy";
+        flatGrid.appendChild(img);
+    });
+
+    viewsList.forEach(src => {
+        let img = document.createElement("img");
+        img.src = src;
+        img.loading = "lazy";
+        viewsGrid.appendChild(img);
+    });
+
+    // модалка
+    const modal = document.getElementById("modal");
+    const modalImg = document.getElementById("modalImg");
+    const closeModal = document.querySelector(".close");
+
+    function openModal(imgSrc) {
+        modal.style.display = "flex";
+        modalImg.src = imgSrc;
     }
 
-    // форма — просто напоминание
-    document.getElementById('simpleForm').addEventListener('submit', function(e) {
-        e.preventDefault();
-        alert('Демо: сообщение ушло бы на sana64@bk.ru (фактически не отправлено)');
-        this.reset();
-    });
-</script>
+    function bindClicks() {
+        document.querySelectorAll(".grid img").forEach(img => {
+            img.onclick = () => openModal(img.src);
+        });
+    }
 
+    bindClicks();
+    const observer = new MutationObserver(() => bindClicks());
+    observer.observe(flatGrid, { childList: true });
+    observer.observe(viewsGrid, { childList: true });
+
+    closeModal.onclick = () => modal.style.display = "none";
+    modal.onclick = (e) => { if(e.target === modal) modal.style.display = "none"; };
+</script>
 </body>
 </html>
